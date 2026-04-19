@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "StudentPortal",
+    "slug": "student-portal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
